@@ -1,0 +1,51 @@
+{
+  "name": "env-guard",
+  "version": "1.0.0",
+  "description": "Validate .env files against schemas, detect missing/extra vars between environments, and catch security issues.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "env-guard": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "node --test tests/test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "validate",
+    "schema",
+    "environment",
+    "variables",
+    "diff",
+    "security",
+    "cli",
+    "ci",
+    "devops"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/env-guard.git"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

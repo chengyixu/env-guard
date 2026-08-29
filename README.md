@@ -127,3 +127,8 @@ All commands exit with code `1` on failure, making them perfect for CI pipelines
 ## License
 
 MIT
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
